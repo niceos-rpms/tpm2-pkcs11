@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tpm2-software/tpm2-pkcs11"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "tpm2-pkcs11",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tpm2-pkcs11"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.9.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "32dd8cca6acdfbda7644286b513fc86d5fa2db1ee2320219f9d3f0a59ae38d86"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "81d3a7ad48601a2fe3d1e836fb0aefc57280a40d083a589f98bea9c3c40b3173"
+        }
+      ],
+      "purl": "pkg:rpm/tpm2-pkcs11@1.9.1-1",
+      "type": "library",
+      "version": "1.9.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ce24aa5ec2471545576e892b6f64fd873a424371bbf9be4ca3a0e689ea11c9b7"
+        }
+      ],
+      "name": "tpm2-pkcs11-1.9.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/tpm2-software/tpm2-pkcs11/releases/download/1.9.1/tpm2-pkcs11-1.9.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tpm2-pkcs11-1.9.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tpm2-software/tpm2-pkcs11"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "tpm2-pkcs11",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tpm2-pkcs11"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.9.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "32dd8cca6acdfbda7644286b513fc86d5fa2db1ee2320219f9d3f0a59ae38d86"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "81d3a7ad48601a2fe3d1e836fb0aefc57280a40d083a589f98bea9c3c40b3173"
+        }
+      ],
+      "purl": "pkg:rpm/tpm2-pkcs11@1.9.1-1",
+      "type": "library",
+      "version": "1.9.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

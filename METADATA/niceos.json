@@ -1,0 +1,138 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:tpm2-software:tpm2-pkcs11:*:*:*:*:*:*:*:*",
+      "reason": "github tpm2-software/tpm2-pkcs11"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:tpm2-pkcs11:tpm2-pkcs11:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "autoconf-archive",
+      "automake",
+      "dbus",
+      "gcc",
+      "libcmocka-devel",
+      "libgcrypt-devel",
+      "libtool",
+      "libyaml-devel",
+      "make",
+      "openssl-devel",
+      "pkgconfig",
+      "python3-PyYAML",
+      "python3-cryptography",
+      "python3-devel",
+      "python3-pip",
+      "python3-pyasn1-modules",
+      "python3-setuptools",
+      "python3-wheel",
+      "sqlite-devel",
+      "tpm2-abrmd-devel",
+      "tpm2-pytss",
+      "tpm2-tools",
+      "tpm2-tss-devel"
+    ],
+    "Requires": [
+      "libyaml",
+      "openssl",
+      "python3",
+      "python3-PyYAML",
+      "python3-cryptography",
+      "python3-pyasn1-modules",
+      "sqlite-libs",
+      "tpm2-abrmd",
+      "tpm2-pkcs11(x86-64) = 1.9.1-1",
+      "tpm2-pytss >= 2.2.1",
+      "tpm2-tools",
+      "tpm2-tss"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/tpm2-pkcs11@1.9.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "81d3a7ad48601a2fe3d1e836fb0aefc57280a40d083a589f98bea9c3c40b3173",
+  "metadata_format": 2,
+  "package_dir": "tpm2-pkcs11",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/tpm2-pkcs11.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "tpm2-pkcs11-1.9.1.tar.gz",
+        "gost12": "5a98a69110dd6adf087c060b7b47dda7b83d37ab6ed57e4744080c0f8d1fae7e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "tpm2-pkcs11-1.9.1.tar.gz",
+        "remote_url": "https://github.com/tpm2-software/tpm2-pkcs11/releases/download/1.9.1/tpm2-pkcs11-1.9.1.tar.gz",
+        "sha256": "ce24aa5ec2471545576e892b6f64fd873a424371bbf9be4ca3a0e689ea11c9b7",
+        "size": 1412372,
+        "token": "https://github.com/tpm2-software/tpm2-pkcs11/releases/download/1.9.1/tpm2-pkcs11-1.9.1.tar.gz",
+        "wanted": "tpm2-pkcs11-1.9.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.9.1-1",
+    "gost12": "df57da74981bf3fd507e04f56d41380934520f7bb4953e80dd17e998235797ea",
+    "license": "BSD-2-Clause",
+    "name_tag": "tpm2-pkcs11",
+    "preprocessed_sha256": "903167d544c292e97e511c09eb9106c28d364fdf184eae5b68e3e182a4451b57",
+    "release": "1",
+    "sha256": "32dd8cca6acdfbda7644286b513fc86d5fa2db1ee2320219f9d3f0a59ae38d86",
+    "summary": "PKCS#11 implementation for TPM 2.0",
+    "url": "https://github.com/tpm2-software/tpm2-pkcs11",
+    "version": "1.9.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "tpm2-software/tpm2-pkcs11"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

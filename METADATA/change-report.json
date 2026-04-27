@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "tpm2-pkcs11",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.9.1-1",
+        "old": "1.9.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "tpm2-pkcs11",
+        "old": "tpm2-pkcs11"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.9.1",
+        "old": "1.9.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "tpm2-pkcs11-1.9.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "32dd8cca6acdfbda7644286b513fc86d5fa2db1ee2320219f9d3f0a59ae38d86",
+      "exists_in_core": true,
+      "new_sha256": "32dd8cca6acdfbda7644286b513fc86d5fa2db1ee2320219f9d3f0a59ae38d86",
+      "old_lock_sha256": "32dd8cca6acdfbda7644286b513fc86d5fa2db1ee2320219f9d3f0a59ae38d86"
+    },
+    "spec_file": "tpm2-pkcs11.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "tpm2-pkcs11",
+  "run_id": "20260427T175349Z"
+}

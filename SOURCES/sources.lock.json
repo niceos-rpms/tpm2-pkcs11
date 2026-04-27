@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "tpm2-pkcs11-1.9.1.tar.gz",
+      "gost12": "5a98a69110dd6adf087c060b7b47dda7b83d37ab6ed57e4744080c0f8d1fae7e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "tpm2-pkcs11-1.9.1.tar.gz",
+      "remote_url": "https://github.com/tpm2-software/tpm2-pkcs11/releases/download/1.9.1/tpm2-pkcs11-1.9.1.tar.gz",
+      "sha256": "ce24aa5ec2471545576e892b6f64fd873a424371bbf9be4ca3a0e689ea11c9b7",
+      "size": 1412372,
+      "token": "https://github.com/tpm2-software/tpm2-pkcs11/releases/download/1.9.1/tpm2-pkcs11-1.9.1.tar.gz",
+      "wanted": "tpm2-pkcs11-1.9.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "tpm2-pkcs11",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.9.1-1",
+    "name": "tpm2-pkcs11",
+    "release": "1",
+    "version": "1.9.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "tpm2-pkcs11.spec",
+    "gost12": "df57da74981bf3fd507e04f56d41380934520f7bb4953e80dd17e998235797ea",
+    "preprocessed_sha256": "903167d544c292e97e511c09eb9106c28d364fdf184eae5b68e3e182a4451b57",
+    "sha256": "32dd8cca6acdfbda7644286b513fc86d5fa2db1ee2320219f9d3f0a59ae38d86"
+  }
+}
