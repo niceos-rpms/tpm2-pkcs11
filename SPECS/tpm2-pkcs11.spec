@@ -1,5 +1,5 @@
 Name:           tpm2-pkcs11
-Version:        1.9.1
+Version:        1.9.2
 Release:        1%{?dist}
 Summary:        PKCS#11 implementation for TPM 2.0
 Summary(ru):    Реализация PKCS#11 для TPM 2.0
@@ -118,5 +118,14 @@ popd
 %{python3_sitelib}/*
 
 %changelog
+* Sat May 02 2026 NiceOS Team <support@niceos.ru> - 1.9.2-1
+- EN: * Update tpm2-pkcs11 to 1.9.2.
+* Backport upstream fixes for tpm2_ptool destroy, certificate lookup, multipart IV handling, and a memory leak.
+* Add support for importing persistent TPM2 keys with tpm2_ptool.
+- RU: * Обновление tpm2-pkcs11 до версии 1.9.2.
+* Подтянуты исправления upstream для tpm2_ptool destroy, поиска сертификата, обработки multipart IV и утечки памяти.
+* Добавлена поддержка импорта постоянных TPM2-ключей через tpm2_ptool.
+
+
 * Tue Jan 13 2026 NiceOS Team <niceos@ncsgp.ru> - 1.9.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
