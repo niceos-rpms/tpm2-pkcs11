@@ -78,7 +78,8 @@ Command-line tools for managing and using TPM2-PKCS11.
 
 %build
 %configure \
-    --enable-unit
+    --enable-unit \
+    --disable-ptool-checks
 
 %make_build PACKAGE_VERSION=%{version}
 
@@ -115,17 +116,19 @@ popd
 
 %files -n %{name}-tools
 %{_bindir}/tpm2_ptool
-%{python3_sitelib}/*
+%{python3_sitelib}/tpm2_pkcs11_tools*
+%{python3_sitelib}/tpm2_pkcs11_tools-*.dist-info/
 
 %changelog
 * Sat May 02 2026 NiceOS Team <support@niceos.ru> - 1.9.2-1
-- EN: * Update tpm2-pkcs11 to 1.9.2.
-* Backport upstream fixes for tpm2_ptool destroy, certificate lookup, multipart IV handling, and a memory leak.
-* Add support for importing persistent TPM2 keys with tpm2_ptool.
-- RU: * Обновление tpm2-pkcs11 до версии 1.9.2.
-* Подтянуты исправления upstream для tpm2_ptool destroy, поиска сертификата, обработки multipart IV и утечки памяти.
-* Добавлена поддержка импорта постоянных TPM2-ключей через tpm2_ptool.
-
+- EN: Update tpm2-pkcs11 to 1.9.2.
+- EN: Backport upstream fixes for tpm2_ptool destroy, certificate lookup,
+  multipart IV handling, and a memory leak.
+- EN: Add support for importing persistent TPM2 keys with tpm2_ptool.
+- RU: Обновление tpm2-pkcs11 до версии 1.9.2.
+- RU: Подтянуты исправления upstream для tpm2_ptool destroy, поиска сертификата,
+  обработки multipart IV и утечки памяти.
+- RU: Добавлена поддержка импорта постоянных TPM2-ключей через tpm2_ptool.
 
 * Tue Jan 13 2026 NiceOS Team <niceos@ncsgp.ru> - 1.9.1-1
-- Initial build for NiceOS (Первая сборка для НАЙС.ОС)
+- Initial build for NiceOS.
